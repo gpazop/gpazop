@@ -1,7 +1,7 @@
 <!-- Los destinos de los paneles se editan en los href de este archivo. -->
 <div align="center">
 <a href="https://mi-primera-web-lilac.vercel.app/"><picture><source media="(max-width: 560px)" srcset="./cards/inicio-movil.svg" /><img src="./cards/inicio.svg" width="100%" alt="Pazo Guillermo, @gpazop. Estudiante de Ingeniería de Sistemas. Desarrollo web, datos, IA y AWS. Abrir portafolio." /></picture></a><br>
-<a href="https://mi-primera-web-lilac.vercel.app/"><img src="./cards/portafolio.svg" width="32%" alt="Portafolio personal" /></a>&nbsp;<a href="#formación"><img src="./cards/formacion.svg" width="32%" alt="Formación en AWS, redes y soporte" /></a>&nbsp;<a href="https://github.com/gpazop?tab=repositories"><img src="./cards/repositorios.svg" width="32%" alt="Ver mis repositorios en GitHub" /></a>
+<a href="https://mi-primera-web-lilac.vercel.app/"><img src="./cards/portafolio.svg" width="32%" alt="Portafolio personal" /></a>&nbsp;<a href="#formación"><img src="./cards/formacion.svg" width="32%" alt="Formación en Cloud, redes y soporte" /></a>&nbsp;<a href="https://github.com/gpazop?tab=repositories"><img src="./cards/repositorios.svg" width="32%" alt="Ver mis repositorios en GitHub" /></a>
 </div>
 
 <p align="center"><a href="https://gpazop.github.io/">Terminal interactiva</a></p>
